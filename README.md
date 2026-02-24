@@ -10,6 +10,11 @@ Based on the official PostgreSQL Books page and community recommendations.
 
 ### 📘 General PostgreSQL
 
+* [**Postgres by Example**](https://github.com/boringcollege/postgres-by-example)
+  *Dariush Abbasi (2026)*
+  A hands-on introduction to PostgreSQL using annotated SQL examples.
+  
+
 * [**Decode PostgreSQL: Understanding the World’s Most Powerful Open Source Database Without Writing Code**](https://decodepress.gumroad.com/l/postgresql)  
   *Ellyne Phneah (2025)*  
   A high‑level, beginner‑friendly overview of PostgreSQL without requiring SQL expertise.
